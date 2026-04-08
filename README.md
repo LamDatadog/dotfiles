@@ -1,4 +1,4 @@
-# Example dotfiles repo for initializing workspaces
+# Example dotfiles repo for initializing workspaces test
 
 This repository is supposed to be used as a template for dotfiles you
 would like to have added to each new workspace that is created.  To use
